@@ -80,7 +80,10 @@ To win the Superprize, you need to select the specific symbol for all 6 cells. I
 
 _Note: if there is more than one person who guesses all 6 cells, the whole jackpot amount is divided proportionally between all winners, according to their bet amounts._
 
-## Valiant Solution — candidate submission
+
+
+
+## Valiant Solution — candidate submission - Ridwan
 
 ### Dynamic house edge (task)
 
@@ -95,7 +98,7 @@ npx truffle test test/CandidateDynamicHouseEdgeTests.js
 
 ### Test run screenshot
 
-Add your terminal screenshot as `docs/candidate-tests.png` so it renders below:
+Terminal screenshot as `docs/candidate-tests.png` so it renders below:
 
 ![Candidate tests — 3 passing](docs/candidate-tests.png)
 
