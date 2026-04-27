@@ -2,8 +2,6 @@
 
 **Repository:** https://github.com/Dar-Sub/valiant-solution  
 
-*(Update the link above if the final URL differs.)*
-
 ---
 
 ## 1. Contract changes
